@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AFESU Morro Velho</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --rosa: #ff5ba0;
+      --laranja: #ff914d;
+      --amarelo: #ffe45c;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #eed497;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background: linear-gradient(90deg, var(--rosa), var(--laranja), var(--amarelo));
+    }
+
+    .navbar-brand, .nav-link {
+      font-weight: bold;
+      color: white !important;
+    }
+
+    header {
+      padding: 100px 0;
+      background: linear-gradient(90deg, var(--rosa), var(--laranja));
+      color: white;
+      text-align: center;
+    }
+
+    header h1 {
+      font-weight: 700;
+    }
+
+    /* CARDS */
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card {
+      border: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    /* FOOTER */
+    footer {
+      background: linear-gradient(90deg, var(--amarelo), var(--laranja), var(--rosa));
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    .carousel-item img {
+      height: 500px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">AFESU Morro Velho Profissional</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cursos">Cursos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header id="inicio" class="mt-5 pt-4">
+    <div class="container">
+      <h1>Escola AFESU Morro Velho Profissional</h1>
+      <p class="lead mt-3">Formando jovens para um futuro brilhante com educação, tecnologia e oportunidades reais.</p>
+    </div>
+  </header>
+
+  <!-- CARROSSEL -->
+  <section id="galeria" class="mt-5">
+    <div id="carouselAfesu" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <img src="imagem/download.png" class="d-block w-100" alt="Educação e tecnologia">
+        </div>
+
+        <div class="carousel-item">
+          <img src="imagem/images.jpg" class="d-block w-100" alt="Alunas estudando">
+        </div>
+
+        <div class="carousel-item">
+          <img src="imagem/download (1).jpg" class="d-block w-100" alt="Projeto escolar">
+        </div>
+
+        <div class="carousel-item">
+          <img src="imagem/images.jpg" class="d-block w-100" alt="Ambiente educativo">
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselAfesu" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselAfesu" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DE CARDS -->
+  <section id="cursos" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4" style="color: var(--rosa); font-weight: bold;">Nossos Cursos</h2>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card">
+            <img src="imagem/8b7883f20ddb771af92b3559692a8151.jpg" alt="">
+            <div class="card-body">
+              <h5 class="card-title">Operador de Microcomputador</h5>
+              <p class="card-text">Ensina a usar computador e programas básicos como Word, Excel, PowerPoint e internet.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <img src="imagem/53083ea2a4a81372d0569889c21dec63.jpg" alt="">
+            <div class="card-body">
+              <h5 class="card-title">Power BI</h5>
+              <p class="card-text">Mostra como analisar dados e criar relatórios e dashboards profissionais.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <img src="imagem/3a568af9be80c85e5e31d093f6d419b1.jpg" alt="">
+            <div class="card-body">
+              <h5 class="card-title">Implantação de Redes Locais</h5>
+              <p class="card-text">Ensina a montar, configurar e manter redes de computadores dentro de empresas.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <img src="imagem/ffbddd37b2ceffe750fc534bfa11429d.jpg" alt="">
+            <div class="card-body">
+              <h5 class="card-title">Designer de Interface Web</h5>
+              <p class="card-text">Forma profissionais que criam telas bonitas, organizadas e fáceis de usar para sites e apps.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <img src="imagem/7384412324c769e447d3c4f86e9ff068.jpg" alt="">
+            <div class="card-body">
+              <h5 class="card-title">Bootstrap</h5>
+              <p class="card-text">Framework que ajuda a montar sites responsivos usando componentes prontos, como cards, botões e carrosséis.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SOBRE -->
+  <section id="sobre" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-4" style="color: var(--laranja); font-weight: bold;">Sobre a Escola</h2>
+      <p>
+        A Escola AFESU Morro Velho Profissional oferece programas educacionais gratuitos para jovens,
+        promovendo conhecimento, cidadania, capacitação tecnológica e oportunidades reais no mercado
+        de trabalho.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4" style="color: var(--amarelo); font-weight: bold;">Fale Conosco</h2>
+
+      <form class="row g-3 justify-content-center">
+        <div class="col-md-4">
+          <input type="text" class="form-control" placeholder="Seu nome" required>
+        </div>
+        <div class="col-md-4">
+          <input type="email" class="form-control" placeholder="Seu e-mail" required>
+        </div>
+        <div class="col-md-8">
+          <textarea class="form-control" rows="4" placeholder="Sua mensagem" required></textarea>
+        </div>
+        <div class="col-md-8">
+          <button type="submit" class="btn" style="background-color: var(--rosa); color: white; font-weight: bold;">Enviar</button>
+        </div>
+      </form>
+
+
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>&copy; 2025 Escola AFESU Morro Velho Profissional | Criado com 💖 Bootstrap</p>
+  </footer>
+
+  <!-- BOOTSTRAP JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
